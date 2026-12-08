@@ -2,25 +2,25 @@
 cask "ccpool-beta" do
   depends_on macos: :ventura
 
-  version "0.4.1"
+  version "0.5.0-rc.2"
 
   on_macos do
     on_arm do
-      sha256 "e3a1204a6bae0b83cf698976bc965079a7b6d4ec6d3b0c82ec3a38b4257bc69b"
+      sha256 "8225d263a088cde756e3034fa89493ee23b8842e8c61c988ac8e959fda50f0bb"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4f751d35377fe7abf1fe38bbe36bcd5d366ca719b9cacb91433f08d745e62934"
+      sha256 "078af581b0cc344e69ca2f45a504404fa00e7d742754d880b927e2c379cd5512"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c2f65cc8eae7acaf6f138fe73250d70ecadb474f8defee6b829b41f986748251"
+      sha256 "e0de519c0abd69882db160435b093fade23d2796b3ab3d3acb51f49aec49166f"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b51eca9d431dec1ff2eb8d0276c9309a30a19451ad7dc64319a54010e197b957"
+      sha256 "3a14f17ca12ecb919b3262176693d9819b9632ddb1032f7da3ebc98e39872c7e"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -35,7 +35,7 @@ cask "ccpool-beta" do
 
   binary "ccpool"
 
-  # No zap stanza required
+  zap :not_required
 
   caveats <<~EOS
     Run `ccpool init` to wire the statusline + warn hooks into
