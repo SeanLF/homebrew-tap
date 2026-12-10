@@ -2,25 +2,25 @@
 cask "ccpool-beta" do
   depends_on macos: :ventura
 
-  version "0.5.0-rc.5"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "53f88681287c800c93aac6ed5b9397a5d2a6eebec757a7fa1315758a0d3b0e55"
+      sha256 "27e731df7bb23fc17f1c663e1b05a385c267593aab8a702e68663d533d0f6f8c"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "36dcb5b77993dd200ce920aa3f3e9cdfc4d9ec61b15588e38f60f75bef3b780c"
+      sha256 "6c34f9d8bf3f607b85a2319a94b8e997bd38ab237ab63cd46ee94b81b05b973f"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8f12609413bd5816d6d561c9d1251a2387e5eebb83ced8d3943a473453ad7f2c"
+      sha256 "f47472f9ca4602e97a72dac57fc5f34e9f57ded0d52e68b1d55a5b8a6acbf853"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d2921e4b51fb57919e001bf83f8f443c7c7a5aa64e136d970553b0898959b3f5"
+      sha256 "5df8135b4a718e54305da5a40f1bb5c53a77741cd57f1b3196f731225991f55f"
       url "https://github.com/SeanLF/ccpool/releases/download/v#{version}/ccpool_#{version}_linux_amd64.tar.gz"
     end
   end
